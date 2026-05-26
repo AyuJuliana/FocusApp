@@ -1,14 +1,14 @@
 //
-//  FocusAppApp.swift
-//  FocusApp
+//  FocusApp.swift
+//  Focus
 //
-//  Created by Ni Komang Ayu Juliana on 25/05/26.
+//  Created by Ni Komang Ayu Juliana on 12/03/26.
 //
 
 import SwiftUI
 
 @main
-struct FocusAppApp: App {
+struct FocusApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

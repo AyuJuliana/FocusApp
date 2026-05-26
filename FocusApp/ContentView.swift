@@ -1,21 +1,24 @@
 //
 //  ContentView.swift
-//  FocusApp
+//  Focus
 //
-//  Created by Ni Komang Ayu Juliana on 25/05/26.
+//  Created by Ni Komang Ayu Juliana on 12/03/26.
 //
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            FirstScreen()
+                .tabItem{
+                    Label("Timer", systemImage: "watch.analog")
+                }
+            SecondScreen()
+                .tabItem{
+                    Label("Statistics", systemImage: "chart.bar.xaxis.descending")
+                }
         }
-        .padding()
     }
 }
 
